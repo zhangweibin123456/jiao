@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>叫号通 隐私政策</title>
+<style>
+  :root { --text:#241F1D; --sub:#6B6059; --line:#ECE2DD; --primary:#EF7C4F; --bg:#FBF8F6; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 18px 56px; background: var(--bg); color: var(--text);
+    font: 16px/1.85 -apple-system, "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 34px 0 6px; }
+  .meta { color: var(--sub); font-size: 13px; margin-bottom: 26px; }
+  h2 { font-size: 16px; margin: 26px 0 8px; padding-left: 10px; border-left: 3px solid var(--primary); }
+  p { margin: 0 0 10px; }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--sub); font-size: 13px; }
+  a { color: var(--primary); }
+</style>
+</head>
+<body>
+<main>
+  <h1>叫号通 隐私政策</h1>
+  <div class="meta">生效日期：2026 年 12 月 10 日　｜　开发者：个人开发者　｜　应用：叫号通（com.free.diancanjiaohao）</div>
+
+  <p>「叫号通」是一款完全免费的本地点单叫号工具。我们重视你的隐私，本应用按「数据只留在本机」的原则设计。</p>
+
+  <h2>一、我们收集的信息</h2>
+  <p>本应用不注册账号、不采集个人信息、不上传任何数据。你录入的项目、价格、订单、店名、员工号等经营数据，全部保存在本机应用沙箱内，开发者无法获取。</p>
+
+  <h2>二、需要的权限与用途</h2>
+  <ul>
+    <li>蓝牙（ACCESS_BLUETOOTH）：仅在你点击「扫描打印机」时申请，用于连接 BLE 小票打印机并发送小票内容。</li>
+    <li>网络与网络状态（INTERNET、GET_NETWORK_INFO）：仅在你主动开启「Web 管理服务」时使用，通过局域网 IP 与本机端口提供页面，供同一 WiFi 下的电脑或手机浏览器维护项目与远程叫号；服务关闭后不再监听。</li>
+    <li>云打印机（可选）：仅当你把打印方式切换为「WiFi 云打印机」并点击打印时，应用会把小票内容（店名、项目名称、数量、口味备注、金额、流水号、时间）通过云打印开放平台接口发送给云打印机厂商服务器，用于转发到你自己名下的打印机；不开启云打印则不会发送任何打印内容。</li>
+  </ul>
+
+  <h2>三、数据存储与删除</h2>
+  <p>所有数据仅存于本机，应用不进行云端同步。卸载本应用即删除全部数据；你也可以在「设置 → 导出备份文件」自行备份，备份文件由你决定存放位置与删除时机。</p>
+
+  <h2>四、第三方服务</h2>
+  <p>本应用不含广告、不接入任何收集个人信息的第三方 SDK。语音播报使用系统内置的离线语音能力，播报文字不会上传。仅在开启云打印时，小票内容会经云打印开放平台（如飞鹅云印）转发到你名下的打印机，除此之外不向任何第三方提供数据。</p>
+
+  <h2>五、未成年人保护</h2>
+  <p>本应用为经营工具，不面向未成年人提供服务，也不会收集未成年人信息。</p>
+
+  <h2>六、你的权利</h2>
+  <p>你可以随时在应用内修改或删除自己录入的数据，也可直接卸载应用清除全部数据。</p>
+
+  <h2>七、政策更新</h2>
+  <p>如本政策有更新，我们会在应用内展示新版文本，你可在「设置 → 隐私政策」查看。</p>
+
+  <h2>八、联系我们</h2>
+  <p>邮箱：<a href="mailto:1215402223@qq.com">1215402223@qq.com</a>。有任何隐私相关的问题，欢迎通过邮件联系。</p>
+
+  <footer>
+    叫号通 · 本页面为应用内隐私政策的同一份文本，用于应用市场展示。<br>
+    <!-- 若后续完成 App 备案，把下面这行换成「沪ICP备xxxxxxxx号-xA」并同步 Theme.ets 的 APP_ICP -->
+    本地单机工具，经营数据仅保存在本机。
+  </footer>
+</main>
+</body>
+</html>
