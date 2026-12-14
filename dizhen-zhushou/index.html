@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地震预警助手 · 隐私政策与使用条款</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 18px 64px;
+    background: #f6f8fb; color: #1b2430;
+    font: 15px/1.75 -apple-system, "HarmonyOS Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid #e3e9f2; border-radius: 16px; padding: 28px 24px 32px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .meta { color: #6b7a90; font-size: 13px; margin-bottom: 20px; }
+  h2 { font-size: 16px; margin: 26px 0 8px; padding-left: 10px; border-left: 3px solid #17b8a6; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .lead { background: #f0fbf9; border: 1px solid #cbeae5; border-radius: 12px; padding: 14px 16px; color: #16433d; }
+  .warn { background: #fff8ec; border: 1px solid #f0dcb4; border-radius: 12px; padding: 14px 16px; color: #5a4218; }
+  footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e9f2; color: #6b7a90; font-size: 13px; }
+  code { background: #f1f4f9; padding: 1px 5px; border-radius: 5px; font-size: 13px; }
+  a { color: #0f8f81; }
+</style>
+</head>
+<body>
+<main>
+  <h1>地震预警助手 · 隐私政策与使用条款</h1>
+  <div class="meta">更新日期：2026 年 12 月 14 日 ｜ 生效日期：2026 年 12 月 14 日 ｜ 适用版本：1.0.0 及以上</div>
+
+  <p class="lead">
+    本政策说明「地震预警助手」（以下简称本应用）如何处理你的信息。简单说：本应用不需要注册登录，
+    不收集你的姓名、手机号、位置、通讯录等个人信息，只在你主动使用联网功能时向公开接口请求地震数据。
+  </p>
+
+  <h2>一、我们不收集的信息</h2>
+  <ul>
+    <li>本应用无需注册或登录，不会向你索取姓名、手机号、身份证号、邮箱等身份信息。</li>
+    <li>本应用不申请定位权限，不会读取你的地理位置、通讯录、短信、相册、麦克风与摄像头。</li>
+    <li>本应用不接入任何广告、统计、推送类第三方 SDK，不做用户画像与定向推荐。</li>
+  </ul>
+
+  <h2>二、联网时产生的信息</h2>
+  <ul>
+    <li>
+      查看地震列表、震情详情时，本应用会请求公开地震速报接口，该请求会携带 IP 地址、请求时间等网络通信必需的信息。
+      这些信息仅用于把数据返回给你的设备，本应用不会将其与你的身份关联，也不会上传或转售。
+    </li>
+    <li>内置地图的底图瓦片由高德地图的公开瓦片服务提供，请求中只包含当前查看区域与缩放级别，不含任何个人信息。</li>
+    <li>
+      点击「外部地图」时会跳转到高德地图或系统地图应用，跳转参数只包含震中的经纬度与地名；
+      跳转后由对方应用按其隐私政策处理信息。
+    </li>
+  </ul>
+
+  <h2>三、存储在你设备上的信息</h2>
+  <ul>
+    <li>最近一次地震列表会缓存在本机，用于断网或弱网时先显示上次的数据。</li>
+    <li>你的偏好设置（自动刷新开关）与「已阅读隐私政策」的状态保存在本机。</li>
+    <li>以上数据仅存放在本机应用沙箱内，不会上传到任何服务器；卸载本应用即被删除。</li>
+  </ul>
+
+  <h2>四、系统权限说明</h2>
+  <ul>
+    <li>网络访问（<code>ohos.permission.INTERNET</code>）：用于获取地震速报数据与地图瓦片。</li>
+    <li>网络状态（<code>ohos.permission.GET_NETWORK_INFO</code>）：用于判断当前是否在线，网络异常时给出提示并展示缓存数据。</li>
+    <li>以上权限属于系统普通权限，不会弹窗索取，也不涉及个人敏感信息。本应用不申请任何其他权限。</li>
+  </ul>
+
+  <h2>五、未成年人保护</h2>
+  <ul>
+    <li>本应用不面向未成年人单独收集任何个人信息，也不含付费、抽奖与社交功能。</li>
+    <li>未满 14 周岁的用户请在监护人指导下使用本应用。</li>
+  </ul>
+
+  <h2>六、你的权利</h2>
+  <ul>
+    <li>你可以随时在「设置 - 应用 - 应用管理 - 地震预警助手」中清除本应用数据或卸载本应用，缓存与偏好设置将一并删除。</li>
+    <li>如需了解或删除与网络请求相关的信息，可通过下方联系方式与我们联系。</li>
+  </ul>
+
+  <h2>七、政策更新</h2>
+  <ul>
+    <li>本政策如有变更，会在新版本发布时同步更新，并保留更新日期。</li>
+    <li>若变更涉及你权利的实质减少，我们会在应用内显著提示。</li>
+  </ul>
+
+  <h2>八、联系我们</h2>
+  <p>如对本政策有疑问，可发送邮件至：<a href="mailto:1215402223@qq.com">1215402223@qq.com</a></p>
+
+  <h2>九、使用条款（务必阅读）</h2>
+  <p class="warn">
+    本应用是<strong>地震信息查询工具，不是地震预警终端，不提供、不发布、不预测地震预警信息</strong>。
+    请务必以中国地震局、各地应急管理部门及官方预警渠道发布的信息为准，请勿仅依赖本应用做避险决策。
+  </p>
+  <ul>
+    <li>地震速报数据来自中国地震台网公开速报信息，经本应用自有接口转发获取，仅供信息查询与科普参考。</li>
+    <li>该接口可能存在延迟、修订、缺漏或中断，震级、位置等参数后续可能被官方修正。</li>
+    <li>因网络中断、设备限制、接口故障等导致的数据延迟或不可用，本应用不承担由此产生的直接或间接损失。</li>
+    <li>请勿将本应用用于任何违法用途，请勿篡改、伪造或以本应用名义发布不实震情信息。</li>
+    <li>科普内容为通用避险常识，具体处置请以当地应急管理部门发布为准。</li>
+  </ul>
+
+  <footer>
+    开发者：<span>请填写开发者主体名称</span> ｜ 应用备案号：<span>请填写 APP 备案号</span><br>
+    本页面可托管于任意支持 HTTPS 的静态站点，托管地址需与 AGC「隐私政策」表单填写的一致。
+  </footer>
+</main>
+</body>
+</html>
